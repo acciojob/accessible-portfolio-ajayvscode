@@ -1,16 +1,44 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+  <header>
+    <h1 role="heading">Alex Rivera — Accessible Web Portfolio</h1>
+  </header>
+
+  <nav role="navigation" aria-label="Primary Navigation">
+    <ul role="list">
+      <li role="listitem"><a href="#about">About</a></li>
+      <li role="listitem"><a href="#projects">Projects</a></li>
+      <li role="listitem"><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="about">
+    <img src="avatar.jpg" alt="Portrait of Alex Rivera smiling in a bright studio" role="img">
+    <p>
+      I am a front-end developer focused on building inclusive, keyboard-friendly, and screen-reader-ready web applications.
+    </p>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <ul role="list">
+        <li role="listitem">Accessible E-Commerce Checkout Flow</li>
+        <li role="listitem">High-Contrast Design System Tokens</li>
+        <li role="listitem">Screen-Reader Friendly Markdown Editor</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Get in touch: alex@example.com</p>
+  </footer>
 
 </body>
-
 </html>
